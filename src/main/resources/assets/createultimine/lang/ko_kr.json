@@ -1,0 +1,12 @@
+{
+  "sidebar_button.createultimine.config": "Create Ultimine 설정",
+  "createultimine.server_settings": "Create Ultimine 서버 설정",
+  "createultimine.server_settings.features": "기능",
+  "createultimine.server_settings.features.manual_applications": "수동 적용",
+  "createultimine.server_settings.features.right_click_wrench": "렌치: 우클릭으로 여러 블록 조정",
+  "createultimine.server_settings.features.copycat_application": "카피캣 적용: 우클릭으로 여러 카피캣 블록에 재질 적용",
+  "createultimine.config.apply.tooltip": "적용:",
+  "createultimine.config.onto.tooltip": "대상:",
+  "createultimine.config.produce.tooltip": "결과:",
+  "createultimine.config.more.tooltip": "그 외..."
+}
